@@ -467,3 +467,29 @@ FPGA | VLSI | Digital Electronics | Embedded Systems | IoT
 
 - [LinkedIn](https://www.linkedin.com/in/shreeya-unhale-81723a331/)
 - [GitHub](https://github.com/ShreeyaUnhale)
+
+
+## Project Collaboration and Individual Contributions
+
+This project was developed as part of an academic team project in Electronics and Telecommunication Engineering at MKSSS Cummins College of Engineering for Women, Pune.
+
+My technical contributions spanned multiple stages of the FPGA development lifecycle, from system architecture and RTL design to functional simulation and hardware implementation.
+
+### My Contributions
+
+- **System Architecture:** Contributed to the functional block diagram, system architecture and design flowchart.
+- **RTL Development:** Developed Verilog HDL code using combinational and sequential logic.
+- **Power and Energy Calculation:** Implemented appliance power calculation and energy accumulation logic.
+- **Progressive Billing:** Developed slab-based electricity tariff calculation logic.
+- **Threshold Detection:** Implemented energy threshold monitoring and persistent alarm functionality.
+- **Display Controller:** Developed seven-segment display decoding, decimal digit multiplexing and automatic display mode selection.
+- **Testbench Development:** Developed Verilog testbenches for functional verification.
+- **Simulation and Verification:** Performed behavioural simulation and waveform analysis using Xilinx Vivado.
+- **FPGA Constraints:** Worked on XDC pin assignments and clock constraints.
+- **Synthesis and Implementation:** Participated in FPGA synthesis, implementation and bitstream generation.
+- **Hardware Testing:** Programmed the FPGA board and tested system functionality using onboard switches, LEDs and the seven-segment display.
+- **Documentation and Presentation:** Contributed to technical documentation, design diagrams, project presentation and hardware demonstration.
+
+This repository serves as a technical portfolio documenting the academic project and my contributions to its development.
+
+---
