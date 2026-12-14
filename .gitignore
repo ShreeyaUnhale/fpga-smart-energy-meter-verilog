@@ -1,0 +1,56 @@
+
+# ============================================================
+# FPGA Smart Energy Meter - Git Ignore Configuration
+# Xilinx Vivado / Verilog HDL
+# ============================================================
+
+# Vivado-generated directories
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.tmp/
+.Xil/
+xsim.dir/
+
+# Vivado logs and journal files
+*.log
+*.jou
+*.str
+*.backup
+
+# Generated FPGA implementation files
+*.bit
+*.bin
+*.dcp
+*.ltx
+*.mmi
+*.bmm
+*.ncd
+*.ngc
+*.ngd
+
+# Simulation-generated files
+*.wdb
+*.wcfg
+*.vcd
+*.vvp
+*.fst
+*.pb
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor configuration
+.vscode/
+.idea/
